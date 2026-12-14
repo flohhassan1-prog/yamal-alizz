@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS yamal_entries (id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY, student text NOT NULL, grade text NOT NULL, kind text NOT NULL, message text NOT NULL, created_at timestamptz NOT NULL DEFAULT now());
